@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://zhang1bob-design.github.io/sitemap.xml
